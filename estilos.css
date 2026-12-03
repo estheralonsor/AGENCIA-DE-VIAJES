@@ -1,0 +1,151 @@
+/* ESTILOS GENERALES DE LA PÁGINA */
+
+/* USAR EN: <body> */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eaf6ff; /* fondo celeste claro */
+  margin: 0;
+  padding: 0;
+}
+
+/* USAR EN: <div> que envuelve TODO el contenido */
+.contenedor {0
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid #bfe6ff;
+  border-radius: 6px;
+}
+
+/* USAR EN: <h1> título principal */
+.titulo {
+  color: #0b4a6f;
+  margin-bottom: 15px;
+}
+
+/* USAR EN: <h2> subtítulos */
+.subtitulo {
+  color: #0b4a6f;
+  margin-bottom: 10px;
+}
+
+/* FORMULARIOS */
+
+/* USAR EN: <form> */
+.formulario {
+  background-color: #f3fbff;
+  border: 1px solid #bfe6ff;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+/* USAR EN: <div> que contiene label + input */
+.grupo-formulario {
+  margin-bottom: 10px;
+}
+
+/* USAR EN: <label> */
+.etiqueta {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #0b4a6f;
+}
+
+/* USAR EN: <input> y <select> */
+.campo {
+  width: 100%;
+  padding: 7px;
+  border: 1px solid #86cfff;
+  border-radius: 4px;
+}
+
+/* BOTONES Y ENLACES */
+
+/* USAR EN: <button> o <a> que actúa como botón */
+.boton {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #bfe9ff;
+  border: 1px solid #3aa7e6;
+  color: #08324a;
+  text-decoration: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* USAR EN: botones al pasar el ratón */
+.boton:hover {
+  background-color: #a9e1ff;
+}
+
+/* TABLAS */
+
+/* USAR EN: <table> */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+/* USAR EN: <th> */
+.tabla th {
+  background-color: #d8f1ff;
+  border: 1px solid #bfe6ff;
+  padding: 8px;
+  text-align: left;
+}
+
+/* USAR EN: <td> */
+.tabla td {
+  border: 1px solid #bfe6ff;
+  padding: 8px;
+}
+
+/* TARJETAS (detalle del viaje) */
+
+/* USAR EN: <div> que contiene el detalle del viaje */
+.tarjeta {
+  background-color: #f3fbff;
+  border: 1px solid #bfe6ff;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+/* USAR EN: <img> del viaje */
+.imagen {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #bfe6ff;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* USAR EN: <p> textos normales */
+.texto {
+  margin-bottom: 8px;
+}
+
+/* MENSAJES */
+
+/* USAR EN: mensajes generales */
+.mensaje {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+/* USAR EN: mensaje correcto */
+.mensaje-ok {
+  background-color: #dff4ff;
+  border: 1px solid #63c1ff;
+}
+
+/* USAR EN: mensaje de error */
+.mensaje-error {
+  background-color: #ffe9ee;
+  border: 1px solid #ff9aa7;
+}

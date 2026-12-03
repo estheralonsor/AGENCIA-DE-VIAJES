@@ -1,0 +1,123 @@
+<?php
+$viajes = [
+  [
+    "id" => 1,
+    "titulo" => "Escapada a Lisboa",
+    "destino" => "Lisboa",
+    "pais" => "Portugal",
+    "tipo" => "Ciudad",
+    "duracion" => 3,
+    "precio" => 249,
+    "plazas" => 8,
+    "imagen" => "lisboa.jpg",
+    "descripcion" => "Un fin de semana perfecto para pasear por Alfama, probar pasteles de nata y ver el atardecer en el mirador."
+  ],
+  [
+    "id" => 2,
+    "titulo" => "Playas de Tenerife",
+    "destino" => "Tenerife",
+    "pais" => "España",
+    "tipo" => "Playa",
+    "duracion" => 5,
+    "precio" => 499,
+    "plazas" => 0,
+    "imagen" => "tenerife.jpg",
+    "descripcion" => "Sol, playa y relax. Ideal para desconectar y visitar el Teide."
+  ],
+  [
+    "id" => 3,
+    "titulo" => "Ruta por los Pirineos",
+    "destino" => "Huesca",
+    "pais" => "España",
+    "tipo" => "Montaña",
+    "duracion" => 4,
+    "precio" => 399,
+    "plazas" => 6,
+    "imagen" => "pirineos.jpg",
+    "descripcion" => "Senderos sencillos, paisajes increíbles y pueblos con encanto. Perfecto para amantes de la naturaleza."
+  ],
+  [
+    "id" => 4,
+    "titulo" => "Fin de semana en Roma",
+    "destino" => "Roma",
+    "pais" => "Italia",
+    "tipo" => "Ciudad",
+    "duracion" => 3,
+    "precio" => 329,
+    "plazas" => 10,
+    "imagen" => "roma.jpg",
+    "descripcion" => "Coliseo, Vaticano y helados. Un clásico para descubrir historia y gastronomía."
+  ],
+  [
+    "id" => 5,
+    "titulo" => "Aventura en Sierra Nevada",
+    "destino" => "Granada",
+    "pais" => "España",
+    "tipo" => "Montaña",
+    "duracion" => 2,
+    "precio" => 189,
+    "plazas" => 4,
+    "imagen" => "sierra_nevada.jpg",
+    "descripcion" => "Escapada corta para disfrutar del aire libre. Ideal para rutas fáciles y buenas vistas."
+  ],
+  [
+    "id" => 6,
+    "titulo" => "Costa Brava en familia",
+    "destino" => "Girona",
+    "pais" => "España",
+    "tipo" => "Playa",
+    "duracion" => 6,
+    "precio" => 579,
+    "plazas" => 7,
+    "imagen" => "costa_brava.jpg",
+    "descripcion" => "Calas tranquilas, pueblos bonitos y actividades para todos. Plan perfecto para verano."
+  ],
+  [
+    "id" => 7,
+    "titulo" => "París imprescindible",
+    "destino" => "París",
+    "pais" => "Francia",
+    "tipo" => "Ciudad",
+    "duracion" => 4,
+    "precio" => 599,
+    "plazas" => 5,
+    "imagen" => "paris.jpg",
+    "descripcion" => "Torre Eiffel, Louvre y paseo por el Sena. Un viaje ideal para tu primera vez en París."
+  ],
+  [
+    "id" => 8,
+    "titulo" => "Islas Griegas: Santorini",
+    "destino" => "Santorini",
+    "pais" => "Grecia",
+    "tipo" => "Playa",
+    "duracion" => 5,
+    "precio" => 749,
+    "plazas" => 3,
+    "imagen" => "santorini.jpg",
+    "descripcion" => "Playas, casas blancas y atardeceres inolvidables. Viaje perfecto para desconectar."
+  ],
+  [
+    "id" => 9,
+    "titulo" => "Bosques y lagos en Suiza",
+    "destino" => "Interlaken",
+    "pais" => "Suiza",
+    "tipo" => "Montaña",
+    "duracion" => 5,
+    "precio" => 799,
+    "plazas" => 2,
+    "imagen" => "suiza.jpg",
+    "descripcion" => "Paisajes espectaculares y rutas suaves. Ideal para fotos y naturaleza."
+  ],
+  [
+    "id" => 10,
+    "titulo" => "Escapada a Málaga",
+    "destino" => "Málaga",
+    "pais" => "España",
+    "tipo" => "Playa",
+    "duracion" => 3,
+    "precio" => 219,
+    "plazas" => 12,
+    "imagen" => "malaga.jpg",
+    "descripcion" => "Buen clima, playa y centro histórico. Perfecto para una escapada rápida."
+  ],
+];
